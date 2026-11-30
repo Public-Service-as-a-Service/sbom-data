@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-11-30T08:10:34Z",
+  "uppdaterad": "2026-11-30T15:59:19Z",
   "repon": [
     {
       "archived": false,
@@ -53,7 +53,7 @@
       "archived": false,
       "html_url": "https://github.com/Sundsvallskommun/web-app-business-center",
       "name": "web-app-business-center",
-      "pushed_at": "2026-11-27T10:38:56Z"
+      "pushed_at": "2026-11-30T15:36:17Z"
     },
     {
       "archived": true,
@@ -95,7 +95,7 @@
       "archived": false,
       "html_url": "https://github.com/Sundsvallskommun/web-app-draken-public",
       "name": "web-app-draken-public",
-      "pushed_at": "2026-11-27T13:50:02Z"
+      "pushed_at": "2026-11-30T11:18:39Z"
     },
     {
       "archived": false,
@@ -107,7 +107,7 @@
       "archived": false,
       "html_url": "https://github.com/Sundsvallskommun/web-app-education-forecast",
       "name": "web-app-education-forecast",
-      "pushed_at": "2026-11-17T14:29:18Z"
+      "pushed_at": "2026-11-30T15:11:05Z"
     },
     {
       "archived": false,
@@ -185,7 +185,7 @@
       "archived": false,
       "html_url": "https://github.com/Sundsvallskommun/web-app-mina-sidor-bolag",
       "name": "web-app-mina-sidor-bolag",
-      "pushed_at": "2026-11-27T14:03:49Z"
+      "pushed_at": "2026-11-30T08:55:32Z"
     },
     {
       "archived": false,
@@ -197,7 +197,7 @@
       "archived": false,
       "html_url": "https://github.com/Sundsvallskommun/web-app-new-personal-files",
       "name": "web-app-new-personal-files",
-      "pushed_at": "2026-11-25T10:07:27Z"
+      "pushed_at": "2026-11-30T13:55:00Z"
     },
     {
       "archived": false,
@@ -209,7 +209,7 @@
       "archived": false,
       "html_url": "https://github.com/Sundsvallskommun/web-app-not",
       "name": "web-app-not",
-      "pushed_at": "2026-11-30T07:22:11Z"
+      "pushed_at": "2026-11-30T14:58:56Z"
     },
     {
       "archived": false,
