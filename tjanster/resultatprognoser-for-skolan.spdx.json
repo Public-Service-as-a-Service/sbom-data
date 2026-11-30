@@ -1,17 +1,17 @@
 {
   "SPDXID": "SPDXRef-DOCUMENT",
   "creationInfo": {
-    "comment": "Genererad ur web-app-education-forecast commit 6a92461a36ac467dac1eb2a70dbe739bd6703e80 (2026-11-17T14:29:12Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
-    "created": "2026-11-17T14:29:12Z",
+    "comment": "Genererad ur web-app-education-forecast commit 76d1e9490c110df36a3a73761cec3324505e4df8 (2026-11-30T15:09:03Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
+    "created": "2026-11-30T15:09:03Z",
     "creators": [
       "Organization: aquasecurity",
       "Tool: trivy-0.74.0"
     ]
   },
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://web-katalog.sundsvall.dev/sbom/resultatprognoser-for-skolan/6a92461a36ac467dac1eb2a70dbe739bd6703e80",
+  "documentNamespace": "https://web-katalog.sundsvall.dev/sbom/resultatprognoser-for-skolan/76d1e9490c110df36a3a73761cec3324505e4df8",
   "hasExtractedLicensingInfos": [],
-  "name": "web-app-education-forecast@6a92461",
+  "name": "web-app-education-forecast@76d1e94",
   "packages": [
     {
       "SPDXID": "SPDXRef-Package-df528aaa08159031",

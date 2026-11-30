@@ -1,17 +1,17 @@
 {
   "SPDXID": "SPDXRef-DOCUMENT",
   "creationInfo": {
-    "comment": "Genererad ur web-app-draken-public commit 1eff7116de3ff60035a4f9e3065c85aa4ab646fa (2026-11-17T07:00:21Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
-    "created": "2026-11-17T07:00:21Z",
+    "comment": "Genererad ur web-app-draken-public commit a4852ad058f2a9ce3614cb6bad57ee36b830a4fe (2026-11-25T09:51:43Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
+    "created": "2026-11-25T09:51:43Z",
     "creators": [
       "Organization: aquasecurity",
       "Tool: trivy-0.74.0"
     ]
   },
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://web-katalog.sundsvall.dev/sbom/arendehantering-och-myndighetsutovning/1eff7116de3ff60035a4f9e3065c85aa4ab646fa",
+  "documentNamespace": "https://web-katalog.sundsvall.dev/sbom/arendehantering-och-myndighetsutovning/a4852ad058f2a9ce3614cb6bad57ee36b830a4fe",
   "hasExtractedLicensingInfos": [],
-  "name": "web-app-draken-public@1eff711",
+  "name": "web-app-draken-public@a4852ad",
   "packages": [
     {
       "SPDXID": "SPDXRef-Package-88befff56bce2a21",
