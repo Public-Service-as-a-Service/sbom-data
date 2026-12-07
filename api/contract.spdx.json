@@ -1,15 +1,15 @@
 {
   "SPDXID": "SPDXRef-DOCUMENT",
   "creationInfo": {
-    "comment": "Genererad ur api-service-contract commit 6f91c984c1ed9d7560e6b91fa9cbd23741349b4b (2026-11-23T11:31:11Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
-    "created": "2026-11-23T11:31:11Z",
+    "comment": "Genererad ur api-service-contract commit 80a438cb3c04b7ffaa6e0ac00f3185aa7f56c094 (2026-12-01T10:17:40Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
+    "created": "2026-12-01T10:17:40Z",
     "creators": [
       "Organization: aquasecurity",
       "Tool: trivy-0.74.0"
     ]
   },
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://public-service-as-a-service.github.io/api-catalogue/sbom/contract/6f91c984c1ed9d7560e6b91fa9cbd23741349b4b",
+  "documentNamespace": "https://public-service-as-a-service.github.io/api-catalogue/sbom/contract/80a438cb3c04b7ffaa6e0ac00f3185aa7f56c094",
   "hasExtractedLicensingInfos": [
     {
       "extractedText": "This component is licensed under \"GPL-2.0-only WITH classpath-exception\"",
@@ -17,7 +17,7 @@
       "name": "GPL-2.0-only WITH classpath-exception"
     }
   ],
-  "name": "api-service-contract@6f91c98",
+  "name": "api-service-contract@80a438c",
   "packages": [
     {
       "SPDXID": "SPDXRef-Repository-741c5ff31ac42f2e",

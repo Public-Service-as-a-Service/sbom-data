@@ -1,17 +1,17 @@
 {
   "SPDXID": "SPDXRef-DOCUMENT",
   "creationInfo": {
-    "comment": "Genererad ur api-opendata commit 876cb39f2b4ca43022524cb0e54a9dee70c78abb (2026-05-05T20:47:06Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
-    "created": "2026-05-05T20:47:06Z",
+    "comment": "Genererad ur api-opendata commit 709ff31d7870358ba44f76d97337f0cd1ecf0f11 (2026-12-04T07:17:06Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
+    "created": "2026-12-04T07:17:06Z",
     "creators": [
       "Organization: aquasecurity",
       "Tool: trivy-0.74.0"
     ]
   },
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://public-service-as-a-service.github.io/api-catalogue/sbom/oppna-data/876cb39f2b4ca43022524cb0e54a9dee70c78abb",
+  "documentNamespace": "https://public-service-as-a-service.github.io/api-catalogue/sbom/oppna-data/709ff31d7870358ba44f76d97337f0cd1ecf0f11",
   "hasExtractedLicensingInfos": [],
-  "name": "api-opendata@876cb39",
+  "name": "api-opendata@709ff31",
   "packages": [
     {
       "SPDXID": "SPDXRef-Repository-741c5ff31ac42f2e",

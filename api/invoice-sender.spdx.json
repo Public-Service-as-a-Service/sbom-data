@@ -1,15 +1,15 @@
 {
   "SPDXID": "SPDXRef-DOCUMENT",
   "creationInfo": {
-    "comment": "Genererad ur api-service-invoice-sender commit eb63d18f6e5389f25fe7c7daf6523e220eade5c0 (2026-11-23T11:31:40Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
-    "created": "2026-11-23T11:31:40Z",
+    "comment": "Genererad ur api-service-invoice-sender commit 79369d7a10913cbe2eb8e812c5b42633633238d6 (2026-12-04T08:56:16Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
+    "created": "2026-12-04T08:56:16Z",
     "creators": [
       "Organization: aquasecurity",
       "Tool: trivy-0.74.0"
     ]
   },
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://public-service-as-a-service.github.io/api-catalogue/sbom/invoice-sender/eb63d18f6e5389f25fe7c7daf6523e220eade5c0",
+  "documentNamespace": "https://public-service-as-a-service.github.io/api-catalogue/sbom/invoice-sender/79369d7a10913cbe2eb8e812c5b42633633238d6",
   "hasExtractedLicensingInfos": [
     {
       "extractedText": "This component is licensed under \"GPL-2.0-only WITH classpath-exception\"",
@@ -17,7 +17,7 @@
       "name": "GPL-2.0-only WITH classpath-exception"
     }
   ],
-  "name": "api-service-invoice-sender@eb63d18",
+  "name": "api-service-invoice-sender@79369d7",
   "packages": [
     {
       "SPDXID": "SPDXRef-Repository-741c5ff31ac42f2e",

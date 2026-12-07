@@ -1,15 +1,15 @@
 {
   "SPDXID": "SPDXRef-DOCUMENT",
   "creationInfo": {
-    "comment": "Genererad ur api-service-operaton commit a3797338e480903b3a63780ce5f4c0656c763b2d (2026-11-27T12:51:37Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
-    "created": "2026-11-27T12:51:37Z",
+    "comment": "Genererad ur api-service-operaton commit c50af7e74a2e2cef89a162a835474b9f47db3ba9 (2026-12-03T13:27:49Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
+    "created": "2026-12-03T13:27:49Z",
     "creators": [
       "Organization: aquasecurity",
       "Tool: trivy-0.74.0"
     ]
   },
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://public-service-as-a-service.github.io/api-catalogue/sbom/operaton/a3797338e480903b3a63780ce5f4c0656c763b2d",
+  "documentNamespace": "https://public-service-as-a-service.github.io/api-catalogue/sbom/operaton/c50af7e74a2e2cef89a162a835474b9f47db3ba9",
   "hasExtractedLicensingInfos": [
     {
       "extractedText": "This component is licensed under \"Public-Domain\"",
@@ -22,7 +22,7 @@
       "name": "GPL-2.0-only WITH classpath-exception"
     }
   ],
-  "name": "api-service-operaton@a379733",
+  "name": "api-service-operaton@c50af7e",
   "packages": [
     {
       "SPDXID": "SPDXRef-Repository-741c5ff31ac42f2e",
