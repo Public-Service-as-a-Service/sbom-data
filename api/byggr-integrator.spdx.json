@@ -1,15 +1,15 @@
 {
   "SPDXID": "SPDXRef-DOCUMENT",
   "creationInfo": {
-    "comment": "Genererad ur api-service-byggr-integrator commit 24057d0dc6719df4cb7c72b12a1c4d6bb8505cc6 (2026-11-23T11:31:11Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
-    "created": "2026-11-23T11:31:11Z",
+    "comment": "Genererad ur api-service-byggr-integrator commit 59a0ee56f91dbd09aa1e91ff56a383a197bd3684 (2026-12-14T20:25:04Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
+    "created": "2026-12-14T20:25:04Z",
     "creators": [
       "Organization: aquasecurity",
       "Tool: trivy-0.74.0"
     ]
   },
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://public-service-as-a-service.github.io/api-catalogue/sbom/byggr-integrator/24057d0dc6719df4cb7c72b12a1c4d6bb8505cc6",
+  "documentNamespace": "https://public-service-as-a-service.github.io/api-catalogue/sbom/byggr-integrator/59a0ee56f91dbd09aa1e91ff56a383a197bd3684",
   "hasExtractedLicensingInfos": [
     {
       "extractedText": "This component is licensed under \"GPL-2.0-only WITH classpath-exception\"",
@@ -17,7 +17,7 @@
       "name": "GPL-2.0-only WITH classpath-exception"
     }
   ],
-  "name": "api-service-byggr-integrator@24057d0",
+  "name": "api-service-byggr-integrator@59a0ee5",
   "packages": [
     {
       "SPDXID": "SPDXRef-Repository-741c5ff31ac42f2e",

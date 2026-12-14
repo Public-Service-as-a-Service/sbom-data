@@ -1,17 +1,17 @@
 {
   "SPDXID": "SPDXRef-DOCUMENT",
   "creationInfo": {
-    "comment": "Genererad ur web-app-business-center commit b78ed7e8352ffc95699700e1592b050446c0fc49 (2026-11-27T10:38:52Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
-    "created": "2026-11-27T10:38:52Z",
+    "comment": "Genererad ur web-app-business-center commit db7f7560b26c709f1db338380b649cf6d02f9ba6 (2026-12-14T14:24:00Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
+    "created": "2026-12-14T14:24:00Z",
     "creators": [
       "Organization: aquasecurity",
       "Tool: trivy-0.74.0"
     ]
   },
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://web-katalog.sundsvall.dev/sbom/mina-sidor-for-foretag-hos-kommunen/b78ed7e8352ffc95699700e1592b050446c0fc49",
+  "documentNamespace": "https://web-katalog.sundsvall.dev/sbom/mina-sidor-for-foretag-hos-kommunen/db7f7560b26c709f1db338380b649cf6d02f9ba6",
   "hasExtractedLicensingInfos": [],
-  "name": "web-app-business-center@b78ed7e",
+  "name": "web-app-business-center@db7f756",
   "packages": [
     {
       "SPDXID": "SPDXRef-Package-4e23bd16f917af38",

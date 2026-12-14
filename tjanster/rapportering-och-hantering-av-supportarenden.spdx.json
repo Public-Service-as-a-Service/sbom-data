@@ -1,15 +1,15 @@
 {
   "SPDXID": "SPDXRef-DOCUMENT",
   "creationInfo": {
-    "comment": "Genererad ur web-app-katla-sm commit 4c19b9a9431b6c69294c1820f99a961c126e9054 (2026-10-19T09:54:17Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
-    "created": "2026-10-19T09:54:17Z",
+    "comment": "Genererad ur web-app-katla-sm commit 63c26a692c702b0aaab9e4d601e975a27a5f66a4 (2026-12-08T07:42:51Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
+    "created": "2026-12-08T07:42:51Z",
     "creators": [
       "Organization: aquasecurity",
       "Tool: trivy-0.74.0"
     ]
   },
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://web-katalog.sundsvall.dev/sbom/rapportering-och-hantering-av-supportarenden/4c19b9a9431b6c69294c1820f99a961c126e9054",
+  "documentNamespace": "https://web-katalog.sundsvall.dev/sbom/rapportering-och-hantering-av-supportarenden/63c26a692c702b0aaab9e4d601e975a27a5f66a4",
   "hasExtractedLicensingInfos": [
     {
       "extractedText": "This component is licensed under \"Public-Domain\"",
@@ -17,7 +17,7 @@
       "name": "Public-Domain"
     }
   ],
-  "name": "web-app-katla-sm@4c19b9a",
+  "name": "web-app-katla-sm@63c26a6",
   "packages": [
     {
       "SPDXID": "SPDXRef-Package-31197b1d67a13199",

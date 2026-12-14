@@ -1,15 +1,15 @@
 {
   "SPDXID": "SPDXRef-DOCUMENT",
   "creationInfo": {
-    "comment": "Genererad ur api-service-seab-loader commit 605619363c0a1d07e8b0d8a77d4c8ed766b5efbf (2026-12-07T06:18:18Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
-    "created": "2026-12-07T06:18:18Z",
+    "comment": "Genererad ur api-service-seab-loader commit 8c268e15ee8957c4fce387d0b882b3a3e533245d (2026-12-14T06:17:13Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
+    "created": "2026-12-14T06:17:13Z",
     "creators": [
       "Organization: aquasecurity",
       "Tool: trivy-0.74.0"
     ]
   },
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://public-service-as-a-service.github.io/api-catalogue/sbom/seab-loader/605619363c0a1d07e8b0d8a77d4c8ed766b5efbf",
+  "documentNamespace": "https://public-service-as-a-service.github.io/api-catalogue/sbom/seab-loader/8c268e15ee8957c4fce387d0b882b3a3e533245d",
   "hasExtractedLicensingInfos": [
     {
       "extractedText": "This component is licensed under \"GPL-2.0-only WITH classpath-exception\"",
@@ -17,7 +17,7 @@
       "name": "GPL-2.0-only WITH classpath-exception"
     }
   ],
-  "name": "api-service-seab-loader@6056193",
+  "name": "api-service-seab-loader@8c268e1",
   "packages": [
     {
       "SPDXID": "SPDXRef-Repository-741c5ff31ac42f2e",

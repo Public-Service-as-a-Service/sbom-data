@@ -1,15 +1,15 @@
 {
   "SPDXID": "SPDXRef-DOCUMENT",
   "creationInfo": {
-    "comment": "Genererad ur api-service-financial-aid commit ff76f3af50525989b8c8a735a0963cb93043c1b3 (2026-11-23T12:11:36Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
-    "created": "2026-11-23T12:11:36Z",
+    "comment": "Genererad ur api-service-financial-aid commit 513277cdcb66bbd1f9d56c7c0a2273bbf4c1e16e (2026-12-11T10:14:46Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
+    "created": "2026-12-11T10:14:46Z",
     "creators": [
       "Organization: aquasecurity",
       "Tool: trivy-0.74.0"
     ]
   },
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://public-service-as-a-service.github.io/api-catalogue/sbom/financial-aid/ff76f3af50525989b8c8a735a0963cb93043c1b3",
+  "documentNamespace": "https://public-service-as-a-service.github.io/api-catalogue/sbom/financial-aid/513277cdcb66bbd1f9d56c7c0a2273bbf4c1e16e",
   "hasExtractedLicensingInfos": [
     {
       "extractedText": "This component is licensed under \"GPL-2.0-only WITH classpath-exception\"",
@@ -17,7 +17,7 @@
       "name": "GPL-2.0-only WITH classpath-exception"
     }
   ],
-  "name": "api-service-financial-aid@ff76f3a",
+  "name": "api-service-financial-aid@513277c",
   "packages": [
     {
       "SPDXID": "SPDXRef-Repository-741c5ff31ac42f2e",
@@ -3878,6 +3878,25 @@
       "primaryPackagePurpose": "APPLICATION"
     },
     {
+      "SPDXID": "SPDXRef-Package-94652df056aeab77",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/se.sundsvall.dept44/dept44-common-validators@8.2.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "name": "se.sundsvall.dept44:dept44-common-validators",
+      "primaryPackagePurpose": "LIBRARY",
+      "sourceInfo": "package found in: pom.xml",
+      "supplier": "NOASSERTION",
+      "versionInfo": "8.2.0"
+    },
+    {
       "SPDXID": "SPDXRef-Package-f14de14fc03a3a04",
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
@@ -3935,7 +3954,7 @@
       "versionInfo": "8.2.0"
     },
     {
-      "SPDXID": "SPDXRef-Package-42f272ffd039fee3",
+      "SPDXID": "SPDXRef-Package-1d7d719da2338b2f",
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
@@ -4013,7 +4032,7 @@
   ],
   "relationships": [
     {
-      "relatedSpdxElement": "SPDXRef-Package-42f272ffd039fee3",
+      "relatedSpdxElement": "SPDXRef-Package-1d7d719da2338b2f",
       "relationshipType": "CONTAINS",
       "spdxElementId": "SPDXRef-Application-157bf9114c968510"
     },
@@ -4126,6 +4145,26 @@
       "relatedSpdxElement": "SPDXRef-Package-e2009726f2b6079a",
       "relationshipType": "DEPENDS_ON",
       "spdxElementId": "SPDXRef-Package-1c8d11a19600816d"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-94652df056aeab77",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-1d7d719da2338b2f"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-9f301a47a0154c6b",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-1d7d719da2338b2f"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-a76f2a5e5b806fea",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-1d7d719da2338b2f"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-f14de14fc03a3a04",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-1d7d719da2338b2f"
     },
     {
       "relatedSpdxElement": "SPDXRef-Package-4a8cf2f48b0ce6be",
@@ -4656,21 +4695,6 @@
       "relatedSpdxElement": "SPDXRef-Package-f8b755603e2ff969",
       "relationshipType": "DEPENDS_ON",
       "spdxElementId": "SPDXRef-Package-41ddeaf3a4cd46a"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-9f301a47a0154c6b",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-42f272ffd039fee3"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-a76f2a5e5b806fea",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-42f272ffd039fee3"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-f14de14fc03a3a04",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-42f272ffd039fee3"
     },
     {
       "relatedSpdxElement": "SPDXRef-Package-596980114197c63",
