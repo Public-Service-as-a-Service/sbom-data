@@ -1,15 +1,15 @@
 {
   "SPDXID": "SPDXRef-DOCUMENT",
   "creationInfo": {
-    "comment": "Genererad ur api-service-financial-aid commit 513277cdcb66bbd1f9d56c7c0a2273bbf4c1e16e (2026-12-11T10:14:46Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
-    "created": "2026-12-11T10:14:46Z",
+    "comment": "Genererad ur api-service-financial-aid commit b79d0a7ab3083845084ba9e6ca30742c95213feb (2026-12-17T11:56:55Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
+    "created": "2026-12-17T11:56:55Z",
     "creators": [
       "Organization: aquasecurity",
       "Tool: trivy-0.74.0"
     ]
   },
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://public-service-as-a-service.github.io/api-catalogue/sbom/financial-aid/513277cdcb66bbd1f9d56c7c0a2273bbf4c1e16e",
+  "documentNamespace": "https://public-service-as-a-service.github.io/api-catalogue/sbom/financial-aid/b79d0a7ab3083845084ba9e6ca30742c95213feb",
   "hasExtractedLicensingInfos": [
     {
       "extractedText": "This component is licensed under \"GPL-2.0-only WITH classpath-exception\"",
@@ -17,7 +17,7 @@
       "name": "GPL-2.0-only WITH classpath-exception"
     }
   ],
-  "name": "api-service-financial-aid@513277c",
+  "name": "api-service-financial-aid@b79d0a7",
   "packages": [
     {
       "SPDXID": "SPDXRef-Repository-741c5ff31ac42f2e",

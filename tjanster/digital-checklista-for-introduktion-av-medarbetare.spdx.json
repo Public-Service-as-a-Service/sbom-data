@@ -1,17 +1,17 @@
 {
   "SPDXID": "SPDXRef-DOCUMENT",
   "creationInfo": {
-    "comment": "Genererad ur web-app-boarding commit bed6fa0fec417aee7ccc81d2fedf7040fb9676cf (2026-10-28T06:56:23Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
-    "created": "2026-10-28T06:56:23Z",
+    "comment": "Genererad ur web-app-boarding commit b642f6e60991185bd115718f38d42406bcecc134 (2026-12-17T08:40:19Z) med trivy-0.74.0. Underhålls av .github/workflows/refresh-sbom.yml i dev-web.",
+    "created": "2026-12-17T08:40:19Z",
     "creators": [
       "Organization: aquasecurity",
       "Tool: trivy-0.74.0"
     ]
   },
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://web-katalog.sundsvall.dev/sbom/digital-checklista-for-introduktion-av-medarbetare/bed6fa0fec417aee7ccc81d2fedf7040fb9676cf",
+  "documentNamespace": "https://web-katalog.sundsvall.dev/sbom/digital-checklista-for-introduktion-av-medarbetare/b642f6e60991185bd115718f38d42406bcecc134",
   "hasExtractedLicensingInfos": [],
-  "name": "web-app-boarding@bed6fa0",
+  "name": "web-app-boarding@b642f6e",
   "packages": [
     {
       "SPDXID": "SPDXRef-Package-69f040a6fdd1c54d",
@@ -5944,7 +5944,7 @@
       "versionInfo": "2.2.2"
     },
     {
-      "SPDXID": "SPDXRef-Package-faddbc2b4ceee091",
+      "SPDXID": "SPDXRef-Package-b822a0a4f9ae0d98",
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
@@ -12356,12 +12356,12 @@
       "versionInfo": "3.2.3"
     },
     {
-      "SPDXID": "SPDXRef-Package-c3939cdb3cf59ee9",
+      "SPDXID": "SPDXRef-Package-a922c560fb2412a0",
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:npm/cypress@15.21.1",
+          "referenceLocator": "pkg:npm/cypress@15.21.2",
           "referenceType": "purl"
         }
       ],
@@ -12372,7 +12372,7 @@
       "primaryPackagePurpose": "LIBRARY",
       "sourceInfo": "package found in: frontend/yarn.lock",
       "supplier": "NOASSERTION",
-      "versionInfo": "15.21.1"
+      "versionInfo": "15.21.2"
     },
     {
       "SPDXID": "SPDXRef-Package-b502093911ccb23c",
@@ -33822,6 +33822,11 @@
       "spdxElementId": "SPDXRef-Application-7c57bfb8f5ff9776"
     },
     {
+      "relatedSpdxElement": "SPDXRef-Package-b822a0a4f9ae0d98",
+      "relationshipType": "CONTAINS",
+      "spdxElementId": "SPDXRef-Application-7c57bfb8f5ff9776"
+    },
+    {
       "relatedSpdxElement": "SPDXRef-Package-b97c256d34e3c7f2",
       "relationshipType": "CONTAINS",
       "spdxElementId": "SPDXRef-Application-7c57bfb8f5ff9776"
@@ -33883,11 +33888,6 @@
     },
     {
       "relatedSpdxElement": "SPDXRef-Package-f849da2cc002755a",
-      "relationshipType": "CONTAINS",
-      "spdxElementId": "SPDXRef-Application-7c57bfb8f5ff9776"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-faddbc2b4ceee091",
       "relationshipType": "CONTAINS",
       "spdxElementId": "SPDXRef-Application-7c57bfb8f5ff9776"
     },
@@ -44862,6 +44862,201 @@
       "spdxElementId": "SPDXRef-Package-a886dee32d0574a8"
     },
     {
+      "relatedSpdxElement": "SPDXRef-Package-126aa692695a1b0e",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-17d8ddb1a4510cbf",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-1b66f3c6a7361d1",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-1e34f51c45494756",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-2491ea41ed8cda96",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-2e855d0d133a18c4",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-2f73046e483374a1",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-3455564aa2c33c5",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-3532b1f6fa5eae6a",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-44ee11fb5027497f",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-48e0997d26dd6fbb",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-4bbeb9617ba90948",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-4dfe85014176cd6d",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-52e5afba94542fee",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-5466c4870af4fcd2",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-55c34ccb5262df13",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-5a70a0a7965ab2bb",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-64692eb083108603",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-651d007a6378fe37",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-67040afb92040ecc",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-68bdeb6876bd0779",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-73c70debf337de6f",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-7a38604f9ca3f6f0",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-7c32638fdc1a85ae",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-900ea26640b68a29",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-9dd0c33c8078dc19",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-af5c4ca4bb90cf0b",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-afcffb3cdec2039e",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-b9f46ef69a9ef69e",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-bb9f4d05c1ee1069",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-c4350ac960e9d2b1",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-cd82f3dfecaf5d62",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-cebebab81dfd50d3",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-de78eb146ff8cb40",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-e028c340e567ef6a",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-e3981e93dd941460",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-e3d120672fb163a6",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-e7102a8142b0a0b4",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-e734856b4d5a5d",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-a922c560fb2412a0"
+    },
+    {
       "relatedSpdxElement": "SPDXRef-Package-74c1e9e264ed15f",
       "relationshipType": "DEPENDS_ON",
       "spdxElementId": "SPDXRef-Package-a980d1935db7dbd0"
@@ -45520,6 +45715,221 @@
       "relatedSpdxElement": "SPDXRef-Package-a7b355d51f7d49c8",
       "relationshipType": "DEPENDS_ON",
       "spdxElementId": "SPDXRef-Package-b7f590086f528139"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-10718f6986df2098",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-1612c5a401f3fa6",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-24342a97aaae1f6f",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-2f760fae72abecbb",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-379bf68914aa50a3",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-42b46785f3b0742b",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-44f23cbd2402d61d",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-4ce129e50bc02c41",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-4de5270cb7a0ade",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-55e45e027266a857",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-581e448eb75d628b",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-5c49e1f546d91331",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-60147d6a8bee8861",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-662d217b0125b88a",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-677ffe23aae746fc",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-7432d66f9e578d7f",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-76cb7df096d44c72",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-7b6f5cf6ad5af562",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-8575f8c8acb21c96",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-891972c1e77a8d29",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-9008b0d4738fc5a",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-90fc7730a93583be",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-9160e579595dcca5",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-92ef062b3f374139",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-9462891dd7c5243a",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-9a4a27faa54f69fe",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-9c690e6fa249d599",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-9c726135f3762290",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-a075c6f014b1cbe9",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-a0c6886ff7525558",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-a5a8b391e82acaa5",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-a922c560fb2412a0",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-b3397c33529efddb",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-b6fd58a7b649314f",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-b99392c723754d57",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-bf723e2f2feedde9",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-c0ce45b8c568007c",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-d1b662b70ed53f23",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-daf8bd9d938cf7aa",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-e4265bfc31d86d12",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-e9a61c25d4db3a43",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-ec31732653919b8b",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Package-f0307a44b3ddee09",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-Package-b822a0a4f9ae0d98"
     },
     {
       "relatedSpdxElement": "SPDXRef-Package-443061487aa3bad6",
@@ -46400,201 +46810,6 @@
       "relatedSpdxElement": "SPDXRef-Package-254756f2b906170e",
       "relationshipType": "DEPENDS_ON",
       "spdxElementId": "SPDXRef-Package-c2d81ef3ec10381d"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-126aa692695a1b0e",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-17d8ddb1a4510cbf",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-1b66f3c6a7361d1",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-1e34f51c45494756",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-2491ea41ed8cda96",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-2e855d0d133a18c4",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-2f73046e483374a1",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-3455564aa2c33c5",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-3532b1f6fa5eae6a",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-44ee11fb5027497f",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-48e0997d26dd6fbb",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-4bbeb9617ba90948",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-4dfe85014176cd6d",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-52e5afba94542fee",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-5466c4870af4fcd2",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-55c34ccb5262df13",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-5a70a0a7965ab2bb",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-64692eb083108603",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-651d007a6378fe37",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-67040afb92040ecc",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-68bdeb6876bd0779",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-73c70debf337de6f",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-7a38604f9ca3f6f0",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-7c32638fdc1a85ae",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-900ea26640b68a29",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-9dd0c33c8078dc19",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-af5c4ca4bb90cf0b",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-afcffb3cdec2039e",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-b9f46ef69a9ef69e",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-bb9f4d05c1ee1069",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-c4350ac960e9d2b1",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-cd82f3dfecaf5d62",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-cebebab81dfd50d3",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-de78eb146ff8cb40",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-e028c340e567ef6a",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-e3981e93dd941460",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-e3d120672fb163a6",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-e7102a8142b0a0b4",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-e734856b4d5a5d",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-c3939cdb3cf59ee9"
     },
     {
       "relatedSpdxElement": "SPDXRef-Package-114f98a784cdcdf6",
@@ -49995,221 +50210,6 @@
       "relatedSpdxElement": "SPDXRef-Package-48c52640247f71c",
       "relationshipType": "DEPENDS_ON",
       "spdxElementId": "SPDXRef-Package-fa543458e81e7bb7"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-10718f6986df2098",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-1612c5a401f3fa6",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-24342a97aaae1f6f",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-2f760fae72abecbb",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-379bf68914aa50a3",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-42b46785f3b0742b",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-44f23cbd2402d61d",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-4ce129e50bc02c41",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-4de5270cb7a0ade",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-55e45e027266a857",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-581e448eb75d628b",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-5c49e1f546d91331",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-60147d6a8bee8861",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-662d217b0125b88a",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-677ffe23aae746fc",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-7432d66f9e578d7f",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-76cb7df096d44c72",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-7b6f5cf6ad5af562",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-8575f8c8acb21c96",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-891972c1e77a8d29",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-9008b0d4738fc5a",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-90fc7730a93583be",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-9160e579595dcca5",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-92ef062b3f374139",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-9462891dd7c5243a",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-9a4a27faa54f69fe",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-9c690e6fa249d599",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-9c726135f3762290",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-a075c6f014b1cbe9",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-a0c6886ff7525558",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-a5a8b391e82acaa5",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-b3397c33529efddb",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-b6fd58a7b649314f",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-b99392c723754d57",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-bf723e2f2feedde9",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-c0ce45b8c568007c",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-c3939cdb3cf59ee9",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-d1b662b70ed53f23",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-daf8bd9d938cf7aa",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-e4265bfc31d86d12",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-e9a61c25d4db3a43",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-ec31732653919b8b",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
-    },
-    {
-      "relatedSpdxElement": "SPDXRef-Package-f0307a44b3ddee09",
-      "relationshipType": "DEPENDS_ON",
-      "spdxElementId": "SPDXRef-Package-faddbc2b4ceee091"
     },
     {
       "relatedSpdxElement": "SPDXRef-Package-7ba8d2cc1d2fb6f",
