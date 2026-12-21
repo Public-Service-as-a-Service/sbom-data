@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-21T08:10:03Z",
+  "uppdaterad": "2026-12-21T12:12:40Z",
   "repon": [
     {
       "archived": false,
@@ -47,7 +47,7 @@
       "archived": false,
       "html_url": "https://github.com/Sundsvallskommun/web-app-boarding",
       "name": "web-app-boarding",
-      "pushed_at": "2026-12-17T08:40:22Z"
+      "pushed_at": "2026-12-21T08:18:40Z"
     },
     {
       "archived": false,
@@ -59,7 +59,7 @@
       "archived": false,
       "html_url": "https://github.com/Sundsvallskommun/web-app-day-planning",
       "name": "web-app-day-planning",
-      "pushed_at": "2026-12-18T06:41:07Z"
+      "pushed_at": "2026-12-21T10:55:47Z"
     },
     {
       "archived": true,
@@ -101,7 +101,7 @@
       "archived": false,
       "html_url": "https://github.com/Sundsvallskommun/web-app-draken-public",
       "name": "web-app-draken-public",
-      "pushed_at": "2026-12-21T07:43:26Z"
+      "pushed_at": "2026-12-21T09:20:53Z"
     },
     {
       "archived": false,
@@ -161,7 +161,7 @@
       "archived": false,
       "html_url": "https://github.com/Sundsvallskommun/web-app-katla-external",
       "name": "web-app-katla-external",
-      "pushed_at": "2026-12-17T11:28:09Z"
+      "pushed_at": "2026-12-21T09:28:23Z"
     },
     {
       "archived": false,
