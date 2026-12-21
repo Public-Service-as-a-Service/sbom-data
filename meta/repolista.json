@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-14T21:25:51Z",
+  "uppdaterad": "2026-12-21T08:10:03Z",
   "repon": [
     {
       "archived": false,
@@ -47,13 +47,19 @@
       "archived": false,
       "html_url": "https://github.com/Sundsvallskommun/web-app-boarding",
       "name": "web-app-boarding",
-      "pushed_at": "2026-12-14T13:26:38Z"
+      "pushed_at": "2026-12-17T08:40:22Z"
     },
     {
       "archived": false,
       "html_url": "https://github.com/Sundsvallskommun/web-app-business-center",
       "name": "web-app-business-center",
-      "pushed_at": "2026-12-14T14:24:03Z"
+      "pushed_at": "2026-12-21T08:04:34Z"
+    },
+    {
+      "archived": false,
+      "html_url": "https://github.com/Sundsvallskommun/web-app-day-planning",
+      "name": "web-app-day-planning",
+      "pushed_at": "2026-12-18T06:41:07Z"
     },
     {
       "archived": true,
@@ -83,7 +89,7 @@
       "archived": false,
       "html_url": "https://github.com/Sundsvallskommun/web-app-draken-admin",
       "name": "web-app-draken-admin",
-      "pushed_at": "2026-12-14T07:36:17Z"
+      "pushed_at": "2026-12-16T09:16:04Z"
     },
     {
       "archived": false,
@@ -95,7 +101,7 @@
       "archived": false,
       "html_url": "https://github.com/Sundsvallskommun/web-app-draken-public",
       "name": "web-app-draken-public",
-      "pushed_at": "2026-12-14T16:36:25Z"
+      "pushed_at": "2026-12-21T07:43:26Z"
     },
     {
       "archived": false,
@@ -155,7 +161,7 @@
       "archived": false,
       "html_url": "https://github.com/Sundsvallskommun/web-app-katla-external",
       "name": "web-app-katla-external",
-      "pushed_at": "2026-12-11T07:18:53Z"
+      "pushed_at": "2026-12-17T11:28:09Z"
     },
     {
       "archived": false,
@@ -185,7 +191,7 @@
       "archived": false,
       "html_url": "https://github.com/Sundsvallskommun/web-app-mina-sidor-bolag",
       "name": "web-app-mina-sidor-bolag",
-      "pushed_at": "2026-12-14T16:02:45Z"
+      "pushed_at": "2026-12-17T13:38:12Z"
     },
     {
       "archived": false,
@@ -209,7 +215,7 @@
       "archived": false,
       "html_url": "https://github.com/Sundsvallskommun/web-app-not",
       "name": "web-app-not",
-      "pushed_at": "2026-12-14T12:13:59Z"
+      "pushed_at": "2026-12-21T07:53:15Z"
     },
     {
       "archived": false,
@@ -269,7 +275,7 @@
       "archived": false,
       "html_url": "https://github.com/Sundsvallskommun/web-app-scenario",
       "name": "web-app-scenario",
-      "pushed_at": "2026-12-08T10:58:20Z"
+      "pushed_at": "2026-12-15T13:53:42Z"
     },
     {
       "archived": false,
